@@ -1,0 +1,1 @@
+GPLv3 Licensed | Copyright © 2024, CoCoPure
